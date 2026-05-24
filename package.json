@@ -1,0 +1,17 @@
+{
+  "name": "madhav-paridhan",
+  "version": "1.0.0",
+  "description": "Madhav Paridhan - Clothing Shop Management System",
+  "scripts": {
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm start",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "electron": "cd electron && npm start",
+    "build:frontend": "cd frontend && npm run build",
+    "start": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
